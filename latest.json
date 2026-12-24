@@ -1,0 +1,10 @@
+{
+  "available": true,
+  "latestVersionCode": 2,
+  "latestVersionName": "1.0.1-beta",
+  "minSupportedVersionCode": 1,
+  "mandatory": false,
+  "releaseNotes": "Faster AI replies & live voice calls, instant Speak Out stop button, and startup stability fix.",
+  "apkPath": "https://github.com/bhushanvs06/gita-sakha-releases/raw/main/app-beta.apk",
+  "sha256": "6d48725542b653dc59dcb25f5a62b4e51770a437b8b64bb029b84a0d0773bbd0"
+}
