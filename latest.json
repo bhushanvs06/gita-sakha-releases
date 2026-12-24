@@ -1,10 +1,10 @@
 {
   "available": true,
-  "latestVersionCode": 6,
-  "latestVersionName": "1.0.5-beta",
+  "latestVersionCode": 7,
+  "latestVersionName": "1.0.6-beta",
   "minSupportedVersionCode": 1,
   "mandatory": false,
-  "releaseNotes": "Fixed YouTube Shorts playback & stale cache refresh, plus added 5 open-license meditation & bansuri music tracks",
+  "releaseNotes": "Fixed YouTube Reel black screen & next-reel scroll bug, added preloading & full-height layout with controls=0",
   "apkPath": "https://github.com/bhushanvs06/gita-sakha-releases/raw/main/app-beta.apk",
-  "sha256": "08a2e8bbb83f492dad7df3e306f8c928490d017385fc0c1f0d767cf380eaeedd"
+  "sha256": "ebae9e589aca9e7f423741b2df79787079c72e5c32cdeddb16aac0af3a822f88"
 }
