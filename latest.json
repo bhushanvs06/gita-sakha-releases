@@ -1,10 +1,10 @@
 {
   "available": true,
-  "latestVersionCode": 2,
-  "latestVersionName": "1.0.1-beta",
+  "latestVersionCode": 3,
+  "latestVersionName": "1.0.2-beta",
   "minSupportedVersionCode": 1,
   "mandatory": false,
-  "releaseNotes": "Faster AI replies & live voice calls, instant Speak Out stop button, and startup stability fix.",
+  "releaseNotes": "First-launch Welcome Tour spotlighting My Krishna chat, plus 200 Karma welcome bonus for testers.",
   "apkPath": "https://github.com/bhushanvs06/gita-sakha-releases/raw/main/app-beta.apk",
-  "sha256": "6d48725542b653dc59dcb25f5a62b4e51770a437b8b64bb029b84a0d0773bbd0"
+  "sha256": "329b6eee179be5ce8df28184ca13b11de8efa4e466872876213db5a30c13a051"
 }
