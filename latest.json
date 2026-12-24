@@ -1,10 +1,10 @@
 {
   "available": true,
-  "latestVersionCode": 4,
-  "latestVersionName": "1.0.3-beta",
+  "latestVersionCode": 5,
+  "latestVersionName": "1.0.4-beta",
   "minSupportedVersionCode": 1,
   "mandatory": false,
-  "releaseNotes": "Fixed startup neural TTS crash (R8/ProGuard JNI keep rules)",
+  "releaseNotes": "Added official YouTube Shorts Reels (Karm Karo & Sambhal) with seamless vertical player",
   "apkPath": "https://github.com/bhushanvs06/gita-sakha-releases/raw/main/app-beta.apk",
-  "sha256": "3195559a81a25f353547d10f019b51265ab11ab1c2e9ee06144aa0206b6f63e1"
+  "sha256": "f1dac19afe763d6220bf44936aad6ee28043c6ce4d13356022da5c1c87d3f687"
 }
