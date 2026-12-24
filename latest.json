@@ -1,10 +1,10 @@
 {
   "available": true,
-  "latestVersionCode": 8,
-  "latestVersionName": "1.0.7-beta",
+  "latestVersionCode": 9,
+  "latestVersionName": "1.0.8-beta",
   "minSupportedVersionCode": 1,
   "mandatory": false,
-  "releaseNotes": "Redesigned Welcome Tour with crisp transparent spotlight cutouts, exact tab alignment, pointer beak, single-line chips, and Reels thumbnail preview during the tour.",
+  "releaseNotes": "Fixed chat hold-to-speak mic: quick accidental taps now show a non-blocking inline hint above the composer instead of covering the mic, and holding across pauses keeps listening seamlessly until release.",
   "apkPath": "https://github.com/bhushanvs06/gita-sakha-releases/raw/main/app-beta.apk",
-  "sha256": "e47ec68eea603bf1eba7d591348fa071cca4bf7be3a46668b510499c0621de3a"
+  "sha256": "709b2e710ee4cc4a5e244d372d10234b1085124284cfd3ae39c29fb669ea9b2b"
 }
