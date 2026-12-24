@@ -1,10 +1,10 @@
 {
   "available": true,
-  "latestVersionCode": 7,
-  "latestVersionName": "1.0.6-beta",
+  "latestVersionCode": 8,
+  "latestVersionName": "1.0.7-beta",
   "minSupportedVersionCode": 1,
   "mandatory": false,
-  "releaseNotes": "Fixed YouTube Reel black screen & next-reel scroll bug, added preloading & full-height layout with controls=0",
+  "releaseNotes": "Redesigned Welcome Tour with crisp transparent spotlight cutouts, exact tab alignment, pointer beak, single-line chips, and Reels thumbnail preview during the tour.",
   "apkPath": "https://github.com/bhushanvs06/gita-sakha-releases/raw/main/app-beta.apk",
-  "sha256": "ebae9e589aca9e7f423741b2df79787079c72e5c32cdeddb16aac0af3a822f88"
+  "sha256": "e47ec68eea603bf1eba7d591348fa071cca4bf7be3a46668b510499c0621de3a"
 }
