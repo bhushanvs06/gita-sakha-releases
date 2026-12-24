@@ -1,10 +1,10 @@
 {
   "available": true,
-  "latestVersionCode": 3,
-  "latestVersionName": "1.0.2-beta",
+  "latestVersionCode": 4,
+  "latestVersionName": "1.0.3-beta",
   "minSupportedVersionCode": 1,
   "mandatory": false,
-  "releaseNotes": "First-launch Welcome Tour spotlighting My Krishna chat, plus 200 Karma welcome bonus for testers.",
+  "releaseNotes": "Fixed startup neural TTS crash (R8/ProGuard JNI keep rules)",
   "apkPath": "https://github.com/bhushanvs06/gita-sakha-releases/raw/main/app-beta.apk",
-  "sha256": "329b6eee179be5ce8df28184ca13b11de8efa4e466872876213db5a30c13a051"
+  "sha256": "3195559a81a25f353547d10f019b51265ab11ab1c2e9ee06144aa0206b6f63e1"
 }
