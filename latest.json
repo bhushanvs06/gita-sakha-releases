@@ -1,10 +1,10 @@
 {
   "available": true,
-  "latestVersionCode": 9,
-  "latestVersionName": "1.0.8-beta",
+  "latestVersionCode": 10,
+  "latestVersionName": "1.0.9-beta",
   "minSupportedVersionCode": 1,
   "mandatory": false,
-  "releaseNotes": "Fixed chat hold-to-speak mic: quick accidental taps now show a non-blocking inline hint above the composer instead of covering the mic, and holding across pauses keeps listening seamlessly until release.",
+  "releaseNotes": "NEW: Face-to-Face 3D Video Call with Krishna! Switch smoothly from Cute Vrindavan to Wise Kurukshetra with a golden finger-snap, enjoy calm audio-synced lip movement, full-paragraph Gita wisdom that never cuts short, an easy Hold-to-Speak mic, and a spotlight banner inside My Krishna chat.",
   "apkPath": "https://github.com/bhushanvs06/gita-sakha-releases/raw/main/app-beta.apk",
-  "sha256": "709b2e710ee4cc4a5e244d372d10234b1085124284cfd3ae39c29fb669ea9b2b"
+  "sha256": "1e14da16d281b6d7cdfd5c5fefb3994e56cb86498e128cbc745ee7e4f53e39dd"
 }
