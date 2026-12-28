@@ -1,10 +1,10 @@
 {
   "available": true,
-  "latestVersionCode": 13,
-  "latestVersionName": "1.0.12-beta",
+  "latestVersionCode": 14,
+  "latestVersionName": "1.0.13-beta",
   "minSupportedVersionCode": 1,
   "mandatory": false,
-  "releaseNotes": "Fixed the 6-7 second pause after the first sentence! Speech now pipelines smoothly sentence-by-sentence locally on-device with zero dead-air gaps.",
-  "apkPath": "https://github.com/bhushanvs06/gita-sakha-releases/raw/main/app-beta.apk",
-  "sha256": "99a6e86d10b862689084a75608f0b55b88e881e1080d024dc14fadf9cfcaf4ed"
+  "releaseNotes": "Wider device compatibility fix: supports Android 6.0+ (API 23), v1+v2+v3 APK signatures, compressed native libraries (47% smaller ~26 MB download), and direct APK download links to prevent parse errors.",
+  "apkPath": "https://raw.githubusercontent.com/bhushanvs06/gita-sakha-releases/main/app-beta.apk",
+  "sha256": "014aca34c0971297c4b6b8b53b8567b3c3291823852fceeb1c68d8567836c3f0"
 }
