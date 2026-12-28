@@ -1,10 +1,10 @@
 {
   "available": true,
-  "latestVersionCode": 12,
-  "latestVersionName": "1.0.11-beta",
+  "latestVersionCode": 13,
+  "latestVersionName": "1.0.12-beta",
   "minSupportedVersionCode": 1,
   "mandatory": false,
-  "releaseNotes": "Portrait orientation locked (no rotation refresh!), Radha-Krishna Jhula is now the default Video Call scene, sharper Kurukshetra scene shifting on career/exam/stress/Gita prompts, and explicit he/she gender rules for Krishna & Radha.",
+  "releaseNotes": "Fixed the 6-7 second pause after the first sentence! Speech now pipelines smoothly sentence-by-sentence locally on-device with zero dead-air gaps.",
   "apkPath": "https://github.com/bhushanvs06/gita-sakha-releases/raw/main/app-beta.apk",
-  "sha256": "448ef756348530193fb417ec6c0319b5d928d00df4213a04fb89f755d34ec013"
+  "sha256": "99a6e86d10b862689084a75608f0b55b88e881e1080d024dc14fadf9cfcaf4ed"
 }
